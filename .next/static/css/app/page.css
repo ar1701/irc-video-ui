@@ -1,0 +1,191 @@
+/*!***************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./app/page.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************/
+.page_main__nw1Wk {
+  flex: 1 1;
+}
+
+.page_dashboard__e1CT4 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: minmax(360px, 1fr) minmax(200px, auto);
+  grid-template-areas:
+    "camera sensors"
+    "log log";
+  grid-gap: 24px;
+  gap: 24px;
+  height: 100%;
+}
+
+.page_panel__yrxLs {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 24px;
+  -webkit-backdrop-filter: blur(16px);
+          backdrop-filter: blur(16px);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.55);
+  position: relative;
+  overflow: hidden;
+}
+
+.page_camera__GSQ3x {
+  grid-area: camera;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page_cameraView__Xkoe8 {
+  flex: 1 1;
+  border-radius: 18px;
+  background: radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.15), transparent 65%),
+    radial-gradient(circle at 80% 30%, rgba(96, 165, 250, 0.2), transparent 60%),
+    url("https://images.unsplash.com/photo-1521120413309-42c4a6e3ef2d?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 24px;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.page_cameraOverlay__O6BNM {
+  background: rgba(15, 23, 42, 0.55);
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: var(--text-primary);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.page_feedStatus__B2tCB {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.page_statusDot__ZNMMv {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.16);
+}
+
+.page_sensors__fVzNa {
+  grid-area: sensors;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.page_sensorsHeader__TU4Aa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page_sensorGrid__3jazg {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-gap: 16px;
+  gap: 16px;
+}
+
+.page_sensorCard__6xFfj {
+  background: rgba(15, 23, 42, 0.65);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: inset 0 0 0 1px rgba(148, 163, 184, 0.15);
+}
+
+.page_sensorLabel__FJPxm {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.page_sensorValue__pAehY {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.page_sensorUnit__Q5_fA {
+  font-size: 1rem;
+  color: var(--accent);
+  margin-left: 6px;
+}
+
+.page_sensorDelta__G1yfb {
+  font-size: 0.85rem;
+  color: #22c55e;
+}
+
+.page_sensorDeltaNeg__OYb78 {
+  color: #f87171;
+}
+
+.page_logPanel__p4BTH {
+  grid-area: log;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page_logHeader__XjQ1k {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.page_logList__1YM4W {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 260px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.page_logEntry__3p4FM {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.page_timestamp__f6RkV {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 1200px) {
+  .page_dashboard__e1CT4 {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "camera"
+      "sensors"
+      "log";
+  }
+}
+
